@@ -1,0 +1,12 @@
+# robots.txt for https://atsushi90.com/
+
+# Allow all search engines to crawl all pages
+User-agent: *
+Allow: /
+
+# Disallow crawling of private or temporary files (if any)
+# Disallow: /private/
+# Disallow: /temp/
+
+# Sitemap location
+Sitemap: https://atsushi90.com/sitemap.xml
