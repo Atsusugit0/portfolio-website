@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile App UI - Portfolio</title>
+    <meta name="description" content="フィットネスアプリのUIデザイン。直感的な操作性を実現。">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon-v2.png">
+    <link rel="apple-touch-icon" href="images/favicon-v2.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/work-detail.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo-v2.png" alt="Atsushi Sugimoto">
+            </a>
+            <button class="menu-toggle" aria-label="メニュー">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="index.html#works" class="nav-link active">Works</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Back Button -->
+    <div class="back-button-wrapper">
+        <div class="container">
+            <a href="index.html#works" class="back-button">
+                <i class="fas fa-arrow-left"></i>
+                <span>Works一覧に戻る</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Work Detail Hero -->
+    <section class="work-detail-hero">
+        <div class="container">
+            <div class="work-detail-header">
+                <div class="work-categories">
+                    <span class="category-tag">UI/UX</span>
+                </div>
+                <h1 class="work-detail-title">Mobile App UI</h1>
+                <p class="work-detail-subtitle">フィットネスアプリのUIデザイン。直感的な操作性を実現</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Detail Content -->
+    <section class="work-detail-section">
+        <div class="container">
+            <!-- Main Image -->
+            <div class="work-main-image">
+                <div class="image-placeholder-large">
+                    <i class="fas fa-image"></i>
+                    <p>メイン画像（1200×750px推奨）</p>
+                </div>
+            </div>
+
+            <!-- Project Info Grid -->
+            <div class="project-info-grid">
+                <div class="project-info-item">
+                    <h3><i class="fas fa-calendar"></i> 期間</h3>
+                    <p>2025年10月 - 2025年12月</p>
+                </div>
+                <div class="project-info-item">
+                    <h3><i class="fas fa-user"></i> クライアント</h3>
+                    <p>株式会社〇〇</p>
+                </div>
+                <div class="project-info-item">
+                    <h3><i class="fas fa-tools"></i> 使用ツール</h3>
+                    <p>Figma, Photoshop, Illustrator</p>
+                </div>
+            </div>
+
+            <!-- Project Description -->
+            <div class="project-content">
+                <div class="content-section">
+                    <h2>プロジェクト概要</h2>
+                    <p>
+                        このプロジェクトは、中小企業向けのECサイトのデザインリニューアル案件です。
+                        既存サイトのユーザビリティ課題を解決し、コンバージョン率の向上を目指しました。
+                    </p>
+                    <p>
+                        ユーザーインタビューやアクセス解析データを基に、購入までの導線を最適化。
+                        モバイルファーストのアプローチで、すべてのデバイスで快適なショッピング体験を実現しています。
+                    </p>
+                    <p>
+                        デザインシステムを構築し、一貫性のあるブランド体験を提供。
+                        シンプルで直感的なインターフェースにより、誰でも簡単に操作できるよう配慮しました。
+                    </p>
+                </div>
+
+                <div class="content-section">
+                    <h2>制作のポイント</h2>
+                    <p>
+                        ユーザー中心設計を徹底し、ペルソナ設定からユーザージャーニーマップの作成まで、
+                        綿密なリサーチを行いました。特にモバイルでの使いやすさを重視し、
+                        タップしやすいボタンサイズや読みやすいフォントサイズを採用しています。
+                    </p>
+                    <p>
+                        カラースキームはブランドガイドラインに沿いながらも、
+                        アクセシビリティを考慮したコントラスト比を確保。
+                        WCAG 2.1のAA基準を満たすデザインを実現しました。
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Next/Previous Navigation（動的生成） -->
+            <div class="work-navigation" id="workNavigation" data-work-id="mobile-app-ui">
+                <!-- JavaScriptで動的に生成されます -->
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <div class="cta-text">
+                    <h2 class="cta-title">Contact</h2>
+                    <p class="cta-description">
+                        プロジェクトのご相談やお見積もりなど、<br>
+                        お気軽にお問い合わせください。
+                    </p>
+                </div>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn-cta-primary">
+                        <span>お問い合わせ</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="mailto:atsusugi90@gmail.com" class="btn-cta-secondary">
+                        <i class="fas fa-envelope"></i>
+                        <span>メールを送る</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/categories.js"></script>
+    <script src="js/works-data.js"></script>
+    <script src="js/work-detail-navigation.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

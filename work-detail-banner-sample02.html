@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>秋のファッションセール - Portfolio</title>
+    <meta name="description" content="洋服セールのプロモーションバナーデザイン。視認性と緊急性を重視した秋のタイムセール告知。">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon-v2.png">
+    <link rel="apple-touch-icon" href="images/favicon-v2.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/work-detail.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo-v2.png" alt="Atsushi Sugimoto">
+            </a>
+            <button class="menu-toggle" aria-label="メニュー">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="index.html#works" class="nav-link active">Works</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Back Button -->
+    <div class="back-button-wrapper">
+        <div class="container">
+            <a href="index.html#works" class="back-button">
+                <i class="fas fa-arrow-left"></i>
+                <span>Works一覧に戻る</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Work Detail Hero -->
+    <section class="work-detail-hero">
+        <div class="container">
+            <div class="work-detail-header">
+                <div class="work-categories">
+                    <span class="category-tag">Ads</span>
+                </div>
+                <h1 class="work-detail-title">秋のファッションセール</h1>
+                <p class="work-detail-subtitle">洋服セールのデザインバナー</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Detail Content -->
+    <section class="work-detail-section">
+        <div class="container">
+            <!-- Main Image -->
+            <div class="work-main-image">
+                <img src="images/banner-fashion-sale.jpg" alt="秋のファッションセール バナーデザイン">
+            </div>
+
+            <!-- Project Info Grid -->
+            <div class="project-info-grid">
+                <div class="project-info-item">
+                    <h3><i class="fas fa-clock"></i> 制作期間</h3>
+                    <p>3時間</p>
+                </div>
+                <div class="project-info-item">
+                    <h3><i class="fas fa-user"></i> クライアント</h3>
+                    <p>N/A</p>
+                </div>
+                <div class="project-info-item">
+                    <h3><i class="fas fa-tools"></i> 使用ツール</h3>
+                    <p>Photoshop</p>
+                </div>
+            </div>
+
+            <!-- Project Description -->
+            <div class="project-content">
+                <div class="content-section">
+                    <h2>プロジェクト概要</h2>
+                    <p>
+                        秋のセールを訴求するタイムセール告知用バナーです。温かみのあるクリームイエローの背景に、楽しげな人物イラストと落ち葉を配して家族層への親しみやすさを演出。中央に大きく赤い「MAX 50% OFF」「TIME SALE」を配置し、割引と緊急性を瞬時に伝えます。終了日時を明示することで「今すぐ行動」を促し、視認性重視の訴求でクリックや購買につなげる設計です。
+                    </p>
+                </div>
+
+                <div class="content-section">
+                    <h2>制作のポイント</h2>
+                    <p>
+                        中央の大見出しを最大サイズで配置し、「割引率」と「TIME SALE」を瞬時に認識できるように設計。強い赤を見出しに使い、背景とのコントラストで視認性と緊急性を確保しています。
+                    </p>
+                    <p>
+                        上部に人物イラストと落ち葉を配置し、季節感とターゲット（家族層）の共感を誘導。情報の優先順位を明確にするため「MAX」→「50%OFF」→「TIME SALE」→「終了日時」の順で視線を誘導しています。
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Next/Previous Navigation（動的生成） -->
+            <div class="work-navigation" id="workNavigation" data-work-id="fashion-sale-banner">
+                <!-- JavaScriptで動的に生成されます -->
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <div class="cta-text">
+                    <h2 class="cta-title">Contact</h2>
+                    <p class="cta-description">
+                        採用に関するご相談や、プロジェクトのお話など、<br>
+                        お気軽にご連絡ください。
+                    </p>
+                </div>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn-cta-primary">
+                        <span>お問い合わせ</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/categories.js"></script>
+    <script src="js/works-data.js"></script>
+    <script src="js/work-detail-navigation.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

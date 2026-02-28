@@ -1,0 +1,442 @@
+/* ========================================
+   Work Detail Page Styles
+   ======================================== */
+
+/* Back Button */
+.back-button-wrapper {
+    padding: 100px 0 20px;
+    background: var(--white);
+}
+
+.back-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 0.8rem 1.5rem;
+    background: var(--secondary-color);
+    color: var(--text-dark);
+    border-radius: 50px;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.back-button:hover {
+    background: var(--text-dark);
+    color: var(--white);
+    transform: translateX(-5px);
+}
+
+/* Work Detail Hero */
+.work-detail-hero {
+    padding: 40px 0 60px;
+    background: var(--white);
+}
+
+.work-detail-header {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.work-categories {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.category-tag {
+    padding: 0.5rem 1.2rem;
+    background: var(--secondary-color);
+    color: var(--text-dark);
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.work-detail-title {
+    font-family: var(--font-display);
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: var(--text-dark);
+    line-height: 1.2;
+}
+
+.work-detail-subtitle {
+    font-size: 1.3rem;
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+/* Work Detail Section */
+.work-detail-section {
+    padding: 40px 0 100px;
+    background: var(--white);
+}
+
+/* Main Image */
+.work-main-image {
+    margin-bottom: 4rem;
+}
+
+.work-main-image img {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: var(--shadow-md);
+    display: block;
+    margin: 0 auto;
+}
+
+.image-placeholder-large {
+    width: 100%;
+    aspect-ratio: 16/10;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255, 255, 255, 0.8);
+    box-shadow: var(--shadow-lg);
+}
+
+.image-placeholder-large i {
+    font-size: 5rem;
+    margin-bottom: 1rem;
+}
+
+.image-placeholder-large p {
+    font-size: 1.1rem;
+}
+
+/* Project Info Grid */
+.project-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 4rem;
+    padding: 2.5rem;
+    background: var(--secondary-color);
+    border-radius: 20px;
+}
+
+.project-info-item h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 0.8rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.project-info-item h3 i {
+    color: var(--accent-color);
+    font-size: 1.1rem;
+}
+
+.project-info-item p {
+    color: var(--text-light);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Project Content */
+.project-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.content-section {
+    margin-bottom: 4rem;
+}
+
+.content-section h2 {
+    font-family: var(--font-display);
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: var(--text-dark);
+    position: relative;
+    padding-bottom: 0.8rem;
+}
+
+.content-section h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 3px;
+    background: var(--accent-color);
+}
+
+.content-section p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--text-light);
+    margin-bottom: 1.5rem;
+}
+
+/* Challenge & Solution Lists - REMOVED */
+/* Work Gallery - REMOVED */
+
+/* Results Grid */
+.results-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.result-card {
+    text-align: center;
+    padding: 2.5rem 1.5rem;
+    background: var(--secondary-color);
+    border-radius: 16px;
+    transition: var(--transition);
+}
+
+.result-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+}
+
+.result-number {
+    font-family: var(--font-display);
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--accent-color);
+    margin-bottom: 0.5rem;
+}
+
+.result-label {
+    font-size: 1rem;
+    color: var(--text-dark);
+    font-weight: 500;
+}
+
+/* Work Navigation */
+.work-navigation {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 5rem;
+    padding-top: 3rem;
+    border-top: 2px solid var(--border-color);
+    flex-wrap: wrap;
+}
+
+.work-nav-button {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.5rem;
+    background: var(--secondary-color);
+    border-radius: 12px;
+    transition: var(--transition);
+    color: var(--text-dark);
+    flex: 1;
+    min-width: 200px;
+}
+
+.work-nav-button:hover {
+    background: var(--text-dark);
+    color: var(--white);
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+}
+
+.work-nav-button.prev {
+    justify-content: flex-start;
+}
+
+.work-nav-button.next {
+    justify-content: flex-end;
+}
+
+.work-nav-button.center {
+    justify-content: center;
+    flex-direction: column;
+    gap: 0.5rem;
+    flex: 0 0 auto;
+}
+
+.work-nav-button.center.full-width {
+    flex: 1;
+}
+
+.work-nav-button.disabled {
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.work-nav-button i {
+    font-size: 1.2rem;
+}
+
+.nav-label {
+    display: block;
+    font-size: 0.85rem;
+    opacity: 0.7;
+    margin-bottom: 0.3rem;
+}
+
+.nav-title {
+    display: block;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .work-navigation {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 1rem;
+        flex-wrap: nowrap;
+    }
+    
+    .work-nav-button {
+        flex: 1 1 0;
+        min-width: 0;
+        padding: 1rem 0.8rem;
+        font-size: 0.9rem;
+    }
+    
+    .work-nav-button.center {
+        order: 0;
+        flex: 0 0 auto;
+        min-width: 80px;
+    }
+    
+    .work-nav-button i {
+        font-size: 1rem;
+    }
+    
+    .nav-label {
+        font-size: 0.75rem;
+    }
+    
+    .nav-title {
+        font-size: 0.85rem;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+}
+}
+
+@media (max-width: 768px) {
+    .work-detail-title {
+        font-size: 2.5rem;
+    }
+    
+    .work-detail-subtitle {
+        font-size: 1.1rem;
+    }
+    
+    .project-info-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        padding: 1.5rem;
+    }
+    
+    .results-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .content-section h2 {
+        font-size: 1.6rem;
+    }
+    
+    /* ナビゲーションボタンをさらに最適化 */
+    .work-navigation {
+        gap: 0.8rem;
+    }
+    
+    .work-nav-button {
+        padding: 0.8rem 0.5rem;
+        font-size: 0.85rem;
+    }
+    
+    .work-nav-button.center {
+        min-width: 70px;
+    }
+    
+    .work-nav-button i {
+        font-size: 0.9rem;
+    }
+    
+    .nav-label {
+        font-size: 0.7rem;
+    }
+    
+    .nav-title {
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .back-button-wrapper {
+        padding: 90px 0 15px;
+    }
+    
+    .work-detail-hero {
+        padding: 30px 0 40px;
+    }
+    
+    .work-detail-title {
+        font-size: 2rem;
+    }
+    
+    .results-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .result-number {
+        font-size: 2.5rem;
+    }
+    
+    /* 小さいスマホでもナビゲーションを横並び */
+    .work-navigation {
+        gap: 0.5rem;
+    }
+    
+    .work-nav-button {
+        padding: 0.7rem 0.3rem;
+        font-size: 0.75rem;
+    }
+    
+    .work-nav-button.center {
+        min-width: 60px;
+        padding: 0.7rem 0.5rem;
+    }
+    
+    .work-nav-button i {
+        font-size: 0.85rem;
+    }
+    
+    .nav-label {
+        font-size: 0.65rem;
+        display: none; /* 小さいスマホではラベルを非表示 */
+    }
+    
+    .nav-title {
+        font-size: 0.75rem;
+        max-width: 80px;
+    }
+    
+    /* 「一覧に戻る」ボタンのアイコンと文字を最適化 */
+    .work-nav-button.center .nav-title {
+        max-width: none;
+    }
+}
+    
+    .work-nav-button {
+        padding: 1rem;
+    }
+}

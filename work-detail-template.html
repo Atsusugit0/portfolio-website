@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>【作品タイトル】 - Portfolio</title>
+    <meta name="description" content="【作品の説明文】">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon-v2.png">
+    <link rel="apple-touch-icon" href="images/favicon-v2.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/work-detail.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo-v2.png" alt="Atsushi Sugimoto">
+            </a>
+            <button class="menu-toggle" aria-label="メニュー">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="index.html#works" class="nav-link active">Works</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Back Button -->
+    <div class="back-button-wrapper">
+        <div class="container">
+            <a href="index.html#works" class="back-button">
+                <i class="fas fa-arrow-left"></i>
+                <span>Works一覧に戻る</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Work Detail Hero -->
+    <section class="work-detail-hero">
+        <div class="container">
+            <div class="work-detail-header">
+                <div class="work-categories">
+                    <span class="category-tag">【カテゴリー1】</span>
+                    <span class="category-tag">【カテゴリー2】</span>
+                </div>
+                <h1 class="work-detail-title">【作品タイトル】</h1>
+                <p class="work-detail-subtitle">【作品のサブタイトル・説明】</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Detail Content -->
+    <section class="work-detail-section">
+        <div class="container">
+            <!-- Main Image -->
+            <div class="work-main-image">
+                <img src="images/【画像ファイル名】.jpg" alt="【作品タイトル】">
+                <!-- 画像がない場合はプレースホルダー -->
+                <!-- <div class="image-placeholder-large">
+                    <i class="fas fa-image"></i>
+                    <p>メイン画像（1200×750px推奨）</p>
+                </div> -->
+            </div>
+
+            <!-- Project Info Grid -->
+            <div class="project-info-grid">
+                <div class="project-info-item">
+                    <h3><i class="fas fa-calendar"></i> 期間</h3>
+                    <p>【制作期間】</p>
+                </div>
+                <div class="project-info-item">
+                    <h3><i class="fas fa-user"></i> クライアント</h3>
+                    <p>【クライアント名】</p>
+                </div>
+                <div class="project-info-item">
+                    <h3><i class="fas fa-tools"></i> 使用ツール</h3>
+                    <p>【使用ツール】</p>
+                </div>
+            </div>
+
+            <!-- Project Description -->
+            <div class="project-content">
+                <div class="content-section">
+                    <h2>プロジェクト概要</h2>
+                    <p>
+                        【プロジェクトの概要を記述】
+                    </p>
+                    <p>
+                        【追加の説明がある場合は段落を追加】
+                    </p>
+                </div>
+
+                <div class="content-section">
+                    <h2>制作のポイント</h2>
+                    <p>
+                        【制作のポイントを記述】
+                    </p>
+                    <p>
+                        【追加のポイントがある場合は段落を追加】
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Next/Previous Navigation -->
+            <div class="work-navigation">
+                <!-- 前の作品がある場合のみ表示 -->
+                <a href="work-detail-【前の作品ID】.html" class="work-nav-button prev">
+                    <i class="fas fa-arrow-left"></i>
+                    <div>
+                        <span class="nav-label">前の作品</span>
+                        <span class="nav-title">【前の作品タイトル】</span>
+                    </div>
+                </a>
+                
+                <!-- 前の作品がない場合は以下をコメントアウトまたは削除 -->
+                <!-- <div class="work-nav-button prev disabled" style="visibility: hidden;"></div> -->
+                
+                <a href="index.html#works" class="work-nav-button center">
+                    <i class="fas fa-th"></i>
+                    <span>一覧に戻る</span>
+                </a>
+                
+                <!-- 次の作品がある場合のみ表示 -->
+                <a href="work-detail-【次の作品ID】.html" class="work-nav-button next">
+                    <div>
+                        <span class="nav-label">次の作品</span>
+                        <span class="nav-title">【次の作品タイトル】</span>
+                    </div>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                
+                <!-- 次の作品がない場合は以下をコメントアウトまたは削除 -->
+                <!-- <div class="work-nav-button next disabled" style="visibility: hidden;"></div> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <div class="cta-text">
+                    <h2 class="cta-title">Contact</h2>
+                    <p class="cta-description">
+                        採用に関するご相談や、プロジェクトのお話など、<br>
+                        お気軽にご連絡ください。
+                    </p>
+                </div>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn-cta-primary">
+                        <span>お問い合わせ</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/categories.js"></script>
+    <script src="js/works-data.js"></script>
+    <script src="js/work-detail-navigation.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
